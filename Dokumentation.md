@@ -109,7 +109,7 @@ if __name__ == "__main__":
 Um das Script anschließend ausführen zu können wurde noch eine virtual environment benötigt. In diesem wird nun eine Text-to-Speech Bibliothek runtergeladen die im Script für das umwandeln des Textes in Audio ermöglicht.
 
 Im VS Code Terminal
-```
+```py
 uv venv
 .\.venv\Scripts\activate
 uv pip install edge-tts openai pygame
@@ -142,7 +142,7 @@ def clean_text_for_speech(text):
 Microsoft hat seine Sicherheitseinstellungen verschärft, aufgrund dessen kann nicht mehr so darauf zugegriffen werden wir zuvor. Im Script wird nun `gTTS` benutzt, die Google Version.
 
 Statt dem alten edgte-tts,
-```
+```py
 import edge_tts
 
  communicate = edge_tts.Communicate(sentence, "de-DE-KillianNeural")
@@ -150,7 +150,7 @@ import edge_tts
 ```
 
 wird nun gTTS verwendet.
-```
+```py
 from gtts import gTTS
 
 # NEU: Wir nutzen Google TTS
@@ -167,7 +167,7 @@ Damit man nicht mehr nur über Tastatur mit Reachy kommunizieren muss, muss ein 
 
 Für die Spracherkennung wird `speech_recognition` verwendet, eine weitere Pythonbibliothek.
 
-```
+```py
 import asyncio
 import re
 import emoji
