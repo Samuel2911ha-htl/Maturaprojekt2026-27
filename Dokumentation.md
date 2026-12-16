@@ -2,6 +2,11 @@
 
 
 
+## KI Modul
+
+Mit OpenRouter kann leicht ein beliebiges KI-Modell verwendet werden. Das 
+dots-studio/dots-3-note-preview
+
 ## Text-to-Speech
 
 Es wird im VS Code gearbeitet. Hier wird ein Python script erstellt um Text-to-Speech für Reachy zu ermöglichen.
